@@ -1,6 +1,6 @@
 **No AI** used in the development of this project
 
-<img src="assets/no_ai_art.svg" alt="No AI Art" width="100">
+<img src="assets/No_AI_code.svg" alt="No AI code" width="100">
 
 ### A CRUD Application made with FastAPI for learning purposes
 
